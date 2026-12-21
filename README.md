@@ -1,16 +1,62 @@
-# React + Vite
+# Country Explorer 🌍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A country explorer application built with React. Discover countries around the world using data from a REST API.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display countries from around the world
+- Search countries by name
+- Filter countries by region
+- View country flags, capitals, population, and regions
+- Loading state while fetching data
+- Error handling for failed API requests
+- Display a message when no countries are found
+- Responsive grid layout
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- CSS
+- Vite
+- REST API
 
-## Expanding the ESLint configuration
+## Screenshot
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Country Explorer](screenshots/country-explorer.png)
+
+## API
+
+Country data is provided by [countries.dev](https://countries.dev/).
+
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/AlpayDevv/country-explorer.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd country-explorer
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Author
+
+AlpayDevv
+
+[GitHub Profile](https://github.com/AlpayDevv)
